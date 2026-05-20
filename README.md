@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Sana Tariq
 
-<!--
-**Codewithsana1/Codewithsana1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌸 About Me
+I am a beginner coder and currently learning web development and coding step by step.  
+I enjoy creating websites and learning new coding skills every day. 🚀
 
-Here are some ideas to get you started:
+## 💻 What I Have Learned
+- Text Formatting in HTML
+- Headings and Paragraphs
+- Bold & Italic Text
+- Basic Website Structure
+- Introduction Website Creation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 My Projects
+Here are some projects I have created:
+
+1. 🌷 Flower Website  
+2. 🇵🇰 Quaid-e-Azam Website  
+3. 🚀 Space Website  
+4. 👩‍💻 Introduction Website  
+5. ✨ Formatting Practice Projects  
+
+## 🎯 My Goal
+I want to improve my coding skills and become a professional web developer in the future.
+
+## 📚 Currently Learning
+- HTML
+- CSS
+- Markdown Language
+- Website Designing
+
+---
+⭐ Thank you for visiting my GitHub profile!
